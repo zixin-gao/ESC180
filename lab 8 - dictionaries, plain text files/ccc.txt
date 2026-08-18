@@ -1,0 +1,978 @@
+Name/Nom School/´ Ecole Location/Endroit
+ Group1:Scoresfrom75to75
+ AGARWAL INIKA FrenchInt’lSchool HappyValley,HongKongSAR
+ AHSAN UMAYEER BloorC.I. Toronto,ON
+ AIOANEI ANTONIA A.Y.JacksonS.S. NorthYork,ON
+ ANTONIADIS STYLIANOSNIKOLAOS GeorgiosIoakeimidis Athens,Greece
+ ANYANWU LIGHT-ALVIN GracelandInt’lSchool PortHarcourt,Nigeria
+ BAI SHIJUN DiocesanBoysSchool Kowloon,HongKongSAR
+ BAJUS MELODY WestgateMennoniteC.I. Winnipeg,MB
+ BESSARAB ANDRII TheCountryDaySchool KingCity,ON
+ BI WENJIE ShenzhenExperimentalSchool ShenzhenGuangdong,China
+ BRANDON ROBERT LyceeClaudel Ottawa,ON
+ CHAN SOPHIA UnionvilleH.S. Markham,ON
+ CHAN CARYSIRUI DiocesanBoysSchool Kowloon,HongKongSAR
+ CHEN MICHAEL GermanSwissInternationalSchool HongKong,HongKongSAR
+ CHEN RISI TrinityCollegeSchool PortHope,ON
+ CHEN RUOXI HefeiNo.8HighSchool Hefei,China
+ CHEN RYAN Anglo-ChineseJuniorCollege Sinagpore,Singapore
+ CHEN NICHOLA FortRichmondC.I. Winnipeg,MB
+ CHENG CHARLES SirWilliamMulockS.S. Newmarket,ON
+ CHO SUNGHYUN BurnabyNorthS.S. Burnaby,BC
+ CHO YONGMIN(DAVID) NorthLondonCollegiateSchoolJe Seogwipo,KoreaRepublicof
+ CHOO MINSOO NepeanH.S. Ottawa,ON
+ CHOU JASON JohnFraserS.S. Mississauga,ON
+ CROWLEY JACK BergenCountyAcademies Hackensack,NJ
+ CRUISE LEXI DavidThompsonS.S. Vancouver,BC
+ DAGA ANIRUDH UWCSouthEastAsiaEastCampus Singapore,Singapore
+ DANISHEVSKY MARK WilliamLyonMackenzieC.I. NorthYork,ON
+ DREYER ANDREW ChristChurchGrammarSchool Claremont,Australia
+ FAN MAXWELL UpperCanadaCollege(UpperSchoo Toronto,ON
+ FENG XINYANG St.ThomasofVillanovaCollege KingCity,ON
+ FENG EDWARD LondonCentralS.S. London,ON
+ FU VINCENT SpringLightEducation Cupertino,CA
+ GANI AYMAN Dr.AnneAndersonHighSchool Edmonton,AB
+ GENERALOV TIMOFEI ColumbiaInt’lCollege Hamilton,ON
+ GILMAN DANIEL BergenCountyAcademies Hackensack,NJ
+ GOKULE ATHARV CameronHeightsC.I. Kitchener,ON
+ GU FANXI GuangzhouForeignLanguageSchool Guangzhou,China
+ GUERTIN LAURENT Coll.AndreGrasset Montreal,QC
+ GUO ANDI UniversityofTorontoSchools Toronto,ON
+ GUPTA ZUBIN KTBYTE Lexington,MA
+ HAN QIANHAO TheBishopStrachanSchool Toronto,ON
+ 2
+StudentHonourRoll Palmar` esd´ etudiants
+ Name/Nom School/´ Ecole Location/Endroit
+ HE YANZIFAN FoshanNewFlightEducationServi FoshanCity,China
+ HORNE AYDEN BishopMacdonellC.H.S. Guelph,ON
+ HU BOYAN EarlofMarchS.S. Kanata,ON
+ HUANG PHIL WilliamLyonMackenzieC.I. NorthYork,ON
+ HUANG AIXI AbbeyParkH.S. Oakville,ON
+ HUANG GUANWEN FrederictonChristianAcademy Fredericton,NB
+ HUI MARCO DiocesanBoysSchool Kowloon,HongKongSAR
+ HUO PEILIN SuzhouForeignLanguageSchool Suzhou,China
+ IYER OM CentennialCollegiate Saskatoon,SK
+ JACQUES GABRIEL E.S.Theriault Timmins,ON
+ JANG JUNGWOO DaeguInternationalSchool Daegu,KoreaRepublicof
+ JIANG RYAN UniversityHillS.S. Vancouver,BC
+ JIANG HUANRONG St.John’sKilmarnockSchool Breslau,ON
+ JIANG MAX MaxfieldAcademy Whitchurch-Stouffville,ON
+ JIANG VINCENT UnionvilleH.S. Markham,ON
+ JOSHI VEDANT A.Y.JacksonS.S. NorthYork,ON
+ JUNG MINJUN NorthLondonCollegiateSchoolJe Seogwipo,KoreaRepublicof
+ KAN HIUCHUN WahYanCollegeKowloon HongKong,HongKongSAR
+ KANG KEVIN FallingbrookM.S. Mississauga,ON
+ KANG JIAQI GoldenAppleJinchengNo.1Second Sichuan,China
+ KARMAN OLEKSANDR WesternCanadaH.S. Calgary,AB
+ KIM JUHYUN JakartaInt’lSchool Jakarta,Indonesia
+ KIM MINJUN NorthLondonCollegiateSchoolJe Seogwipo,KoreaRepublicof
+ LAM ELIZABETH DiocesanGirls’School Kowloon,HongKongSAR
+ LAZARCHYK ANTON ThornhillS.S. Thornhill,ON
+ LEE JUNSEOK NorthLondonCollegiateSchoolJe Seogwipo,KoreaRepublicof
+ LEE AIDAN MageeS.S. Vancouver,BC
+ LEE SEAN St.Michael’sChoirSchool Toronto,ON
+ LI HENRY UniversityofTorontoSchools Toronto,ON
+ LI ZEYAN LisgarC.I. Ottawa,ON
+ LI ERIC McCannySecondarySchool Scarborough,ON
+ LI SIYUAN St.John’s-RavenscourtSchool Winnipeg,MB
+ LI DORA UniversityofTorontoSchools Toronto,ON
+ LI YANCEN GoldenAppleJinchengNo.1Second Sichuan,China
+ LI YERAN NanjingForeignLanguageSchoolI Nanjing,China
+ LI YILIN UniversityofTorontoSchools Toronto,ON
+ LIANG HONGXIANG FoshanNewFlightEducationServi FoshanCity,China
+ LIM JIMIN NorthLondonCollegiateSchoolJe Seogwipo,KoreaRepublicof
+ LING JAOTIN UniversityofTorontoSchools Toronto,ON
+ LIU HENGRUI NanjingForeignLanguageSchoolI Nanjing,China
+ LIU MINGDE GoldenAppleJinchengNo.1Second Sichuan,China
+ LIU TAOWEI OutstandingInternationalAcademy Markham,ON
+ LIU ZIQIAO WahYanCollegeKowloon HongKong,HongKongSAR
+ LIU DONGWEI OutstandingInternationalAcademy Markham,ON
+ LO CHEUKYIRYAN DiocesanBoysSchool Kowloon,HongKongSAR
+ LOK CHISUM DiocesanBoysSchool Kowloon,HongKongSAR
+ LOMOV NICK BayviewS.S. RichmondHill,ON
+ LU WENZHENG HefeiNo.8HighSchool Hefei,China
+ 3
+StudentHonourRoll Palmar` esd´ etudiants
+ Name/Nom School/´ Ecole Location/Endroit
+ LUNG PINGHIM WahYanCollegeKowloon HongKong,HongKongSAR
+ LUO YILE GoldenAppleJinchengNo.1Second Sichuan,China
+ LUO EDWARD ArchbishopMacDonaldH.S. Edmonton,AB
+ LUO HANNAH SouthFayetteHighSchool McDonald,PA
+ LV WANG LuctonSchoolShanghai Shanghai,China
+ MA QIZHOU NanjingForeignLanguageSchoolI Nanjing,China
+ MAO WENDA LisgarC.I. Ottawa,ON
+ MAO ZINING NanjingForeignLanguageSchoolI Nanjing,China
+ MOK SENYI HarrowInternationalSchoolHong HongKong,HongKongSAR
+ NAITRAM SHIVESH CentennialSr.PS Brampton,ON
+ NG SEAN DiocesanBoysSchool Kowloon,HongKongSAR
+ OBBARD LESLIE LaurelHeightsSecondarySchool Waterloo,ON
+ PANG PETER UnionvilleH.S. Markham,ON
+ PENG ALEXANDER OakvilleTrafalgarH.S. Oakville,ON
+ POURNAJAFIAN ARYAN JarvisC.I. Toronto,ON
+ PU JESSICA St.RobertC.H.S. Thornhill,ON
+ PUJARA NEETYA AlexanderMuirPublicSchool Newmarket,ON
+ QI ALEX UniversityHillS.S. Vancouver,BC
+ RAMESHVIDHYA PUHALENTHI BergenCountyAcademies Hackensack,NJ
+ RASKIN THOMAS BergenCountyAcademies Hackensack,NJ
+ READ JORDAN InnisdaleS.S. Barrie,ON
+ SAYANTHAN DHILOSHAN MarkvilleS.S. Markham,ON
+ SHARMA RYAN UniversityofTorontoSchools Toronto,ON
+ SHUM YATYIN WahYanCollegeKowloon HongKong,HongKongSAR
+ SIMON DANIEL OakridgeS.S. London,ON
+ SINGH RAUNAK BergenCountyAcademies Hackensack,NJ
+ SINGHMANGARAJ SOHAM GermanSwissInternationalSchool HongKong,HongKongSAR
+ SONG ANDY CrescentSchool NorthYork,ON
+ SONMEZ BARIS RobertCollege IstanbulArnavutkoy,Turkey
+ STOCKWELL ARI RiverdaleCountrySchool Bronx,NY
+ SU JONATHAN GermanSwissInternationalSchool HongKong,HongKongSAR
+ SUN NICOLAS LondonCentralS.S. London,ON
+ SUN JASON StephenLewisS.S. Thornhill,ON
+ SUN MICHAEL ApplebyCollege Oakville,ON
+ TANG JIAHUA SpringLightEducation Cupertino,CA
+ TANG HAOCHENG NanjingForeignLanguageSchoolI Nanjing,China
+ TJIUNARDI JETHRO Anglo-ChineseJuniorCollege Sinagpore,Singapore
+ TOKUDA TORAZO UWCSouthEastAsiaEastCampus Singapore,Singapore
+ VARGHESE VIVEK ChristChurchGrammarSchool Claremont,Australia
+ VARGHESE SHAWN BergenCountyAcademies Hackensack,NJ
+ WAKEFIELD CONNOR Kitchener-WaterlooC.I.andV.I. Kitchener,ON
+ WAN VICK BeijingMingchengAcademy Beijing,China
+ WANG ZERUI SuzhouForeignLanguageSchool Suzhou,China
+ WANG TERRY UniversityTransitionProgram Vancouver,BC
+ WANG KENNETH WilliamLyonMackenzieC.I. NorthYork,ON
+ WANG WENBO SirWinstonChurchillS.S. Vancouver,BC
+ WANG IRENE JohnFraserS.S. Mississauga,ON
+ WANG ENOCH BishopCarrollH.S. Calgary,AB
+ 4
+StudentHonourRoll Palmar` esd´ etudiants
+ Name/Nom School/´ Ecole Location/Endroit
+ WANG TINWAIAIDY ShenzhenGritAcademy Shenzhen,China
+ WANG ZIXUAN FoshanNewFlightEducationServi FoshanCity,China
+ WANG LARRY McCannySecondarySchool Scarborough,ON
+ WONG TSZHO DiocesanBoysSchool Kowloon,HongKongSAR
+ WONG HUILOK WahYanCollegeKowloon HongKong,HongKongSAR
+ WU CAIJIE NanjingForeignLanguageSchoolI Nanjing,China
+ WU ERIC ChineseInt’lSchool HongKong,HongKongSAR
+ WU NINGYUAN HefeiNo.8HighSchool Hefei,China
+ WYBENGA VICTOR CardinalNewmanC.S.S. StoneyCreek,ON
+ XIA ANDREW EastonAreaH.S. Easton,PA
+ XIE ANDREW GermanSwissInternationalSchool HongKong,HongKongSAR
+ XIE LINGHAO WahYanCollegeKowloon HongKong,HongKongSAR
+ XU ADAM WahYanCollegeKowloon HongKong,HongKongSAR
+ XU BILL SuonAcademyQueenslea NorthYork,ON
+ XUE LANXIN NanjingForeignLanguageSchoolI Nanjing,China
+ YAN ALEX WilliamLyonMackenzieC.I. NorthYork,ON
+ YANG KEVIN St.RobertC.H.S. Thornhill,ON
+ YANG AARON UniversityofTorontoSchools Toronto,ON
+ YANG ERIC IroquoisRidgeH.S. Oakville,ON
+ YANG SKYLER EltonAcademy RichmondHill,ON
+ YE JONATHAN WilliamLyonMackenzieC.I. NorthYork,ON
+ YIN SIQIN OutstandingInternationalAcademy Markham,ON
+ YOHARAN APILAASH J.ClarkeRichardsonC.I. Ajax,ON
+ YU AMY SammamishChineseSchool Sammamish,WA
+ YU ATHENA XspaceUnicademyVancouver Richmond,BC
+ YU LEON PrinceofWalesS.S. Vancouver,BC
+ YUAN BARON CrosbyHeightsP.S. RichmondHill,ON
+ YUTONG LIU SuzhouForeignLanguageSchool Suzhou,China
+ ZENG FRANK SammamishChineseSchool Sammamish,WA
+ ZENG YUE AbbeyParkH.S. Oakville,ON
+ ZHANG STING St.Michael’sUniv.School Victoria,BC
+ ZHANG BRIAN WilliamLyonMackenzieC.I. NorthYork,ON
+ ZHANG ZHIWEN ShenzhenExperimentalSchool ShenzhenGuangdong,China
+ ZHANG ZIHAN ZhenhaiH.S.CambridgeInt’lCent Ningbo,China
+ ZHANG RUOYU OutstandingInternationalAcademy Markham,ON
+ ZHANG XUANYI UpperCanadaCollegeUpperSchool Toronto,ON
+ ZHANG JEFFERY UniversityofTorontoSchools Toronto,ON
+ ZHANG HONGBI BeijingNewTalentAcademy Beijing,China
+ ZHANG LEI MarkvilleS.S. Markham,ON
+ ZHANG ETHAN AbbeyParkH.S. Oakville,ON
+ ZHANG LUCAS SentinelS.S. WestVancouver,BC
+ ZHANG KEVIN HenryWiseWoodSr.H.S Calgary,AB
+ ZHANG DARWIN IroquoisRidgeH.S. Oakville,ON
+ ZHAO LIUXUANHAO EvanHardyC.I. Saskatoon,SK
+ ZHENG HAO FoshanNewFlightEducationServi FoshanCity,China
+ ZHOU JUSTIN CanadaRoyalArtsHighSchool Vancouver,BC
+ ZHOU ZHIYUAN EarlofMarchS.S. Kanata,ON
+ ZHOU DONGXIAO Richmond,BC
+ 5
+StudentHonourRoll Palmar` esd´ etudiants
+ Name/Nom School/´ Ecole Location/Endroit
+ ZHOU RICHARD DiocesanBoysSchool Kowloon,HongKongSAR
+ ZHOU YIHANG NanjingForeignLanguageSchoolI Nanjing,China
+ ZHOU RUI OutstandingInternationalAcademy Markham,ON
+ Group2:Scoresfrom68to74
+ ALSHIRAWI HANALINA NumbersEducationSupport Dubai,UnitedArabEmirates
+ APHIWETSA PATTANAN St.Michael’sUniv.School Victoria,BC
+ BLESSING ALAN StonehillInternationalSchool Bangalore,India
+ CHAKRABORTY SOHAM UniversityofTorontoSchools Toronto,ON
+ CHAN SEONGLAI PuiChingMiddleSchoolMacau Macau,MacauSAR
+ CHEN YAORUI WuhanBritain-ChinaSchool Wuhan,China
+ CHEN FELIX ShanghaiH.S.Int’lDivision Shanghai,China
+ CHEN KIMI DominicanInternationalSchoolTa TaipeiCity,Taiwan
+ CHEUNG RYAN GermanSwissInternationalSchool HongKong,HongKongSAR
+ CONG ZHIWEI ApplebyCollege Oakville,ON
+ DENG XIAOHU BITSchoolofComputerScience Beijing,China
+ DU KERUI WuhanBritain-ChinaSchool Wuhan,China
+ DUBINA ALISA AberdeenHallPreparatorySchool Kelowna,BC
+ DUJARI PAAYAS GermanSwissInternationalSchool HongKong,HongKongSAR
+ DUNBAR ANTON RiverdaleC.I. Toronto,ON
+ EDWARDS ALEXANDER WaterlooC.I. Waterloo,ON
+ EKMEKCI ANNA BergenCountyAcademies Hackensack,NJ
+ ERUKULLA RAHUL BellHighSchool Nepean,ON
+ FANG OLIVIA KTBYTEHK Mongkok,HongKongSAR
+ FANG HEYUAN HolyTrinitySchool RichmondHill,ON
+ FUNG JAYDEN GermanSwissInternationalSchool HongKong,HongKongSAR
+ GAO YIYANG OutstandingInternationalAcademy Markham,ON
+ GAO RUBY Hillfield-StrathallanColl.H.S. Hamilton,ON
+ GARG DEVAN TanglinTrustSchool Singapore,Singapore
+ GROMADZKI DAVID KitsilanoS.S.(English) Vancouver,BC
+ GUAN ESTAR MarkvilleS.S. Markham,ON
+ GUO OLIVER ElginParkS.S. Surrey,BC
+ HU ETHAN St.RobertC.H.S. Thornhill,ON
+ HU ANDREW VictoriaParkC.I. NorthYork,ON
+ HUANG JEFFREY VankeMeishaAcademy Shenzhen,China
+ HUANG DAVID A.Y.JacksonS.S. NorthYork,ON
+ HUI JINGTIAN NanjingForeignLanguageSchoolI Nanjing,China
+ HURST BROGAN ThomasA.StewartS.S. Peterborough,ON
+ ISLAM RAIYAN DanforthCollandTech. Inst. Toronto,ON
+ JOSEPH ETHAN St.FrancisXavierS.S. Mississauga,ON
+ JUNZHE QIU ChengduForeignLang.Sch.SINO-C Chengdu,China
+ KEMPSON WILL ChristChurchGrammarSchool Claremont,Australia
+ KIM GIHYUN CheongnaDaltonSchool Incheon,KoreaRepublicof
+ KOOTSTRA NATE SandwichS.S. Windsor,ON
+ KOSOV IVAN GrantParkH.S. Winnipeg,MB
+ KULSHRESTHA AADI HaroldM.BrathwaiteS.S. Brampton,ON
+ KWAK SOL St.BenedictC.S.S. Cambridge,ON
+ LAM BOB WestIslandSchool HongKong,HongKongSAR
+ 6
+StudentHonourRoll Palmar` esd´ etudiants
+ Name/Nom School/´ Ecole Location/Endroit
+ LAU AYDAN ChineseInt’lSchool HongKong,HongKongSAR
+ LEE MARCO HarrowInternationalSchoolHong HongKong,HongKongSAR
+ LEUNG LUCAS MarkvilleS.S. Markham,ON
+ LI HONGRUI WuhanBritain-ChinaSchool Wuhan,China
+ LI MINGYANG GoldenAppleJinchengNo.1Second Sichuan,China
+ LI RYAN BellHighSchool Nepean,ON
+ LIM HYUNJIN DaeguInternationalSchool Daegu,KoreaRepublicof
+ LIU PINZHI OutstandingInternationalAcademy Markham,ON
+ LIU ENMING WuhanBritain-ChinaSchool Wuhan,China
+ LIU ZIRAN OutstandingInternationalAcademy Markham,ON
+ LU BILLY SpringLightEducation Cupertino,CA
+ LU MARS ApplebyCollege Oakville,ON
+ MA JESSE PortMoodySr.S.S. PortMoody,BC
+ NARVAEZ OSCAR ChristChurchGrammarSchool Claremont,Australia
+ OUYANG SICHENG WuhanBritain-ChinaSchool Wuhan,China
+ PATEL RUDRA WestwoodCommunityH.S. FortMcMurray,AB
+ PENICHE ROMEU MotherTeresaC.S.S. London,ON
+ PRATHIFKUMAR THANOSAN CentralPeelS.S. Brampton,ON
+ RASTOGI ISHIT AmityInt’lSchool Noida,India
+ SAWHNEY ARYAMAN CameronHeightsC.I. Kitchener,ON
+ SHANKAR SHRAAVYA StonehillInternationalSchool Bangalore,India
+ SINGARAJU AKHILESH StonehillInternationalSchool Bangalore,India
+ SKYBA ANTHONY SirWilliamMulockS.S. Newmarket,ON
+ SUN YANGXUEZHE CodingMindAcademy Irvine,CA
+ TIAN HONGYI UniversityofTorontoSchools Toronto,ON
+ TUNG JAMES A.Y.JacksonS.S. NorthYork,ON
+ VU THOMAS WesternTech.Comm.School Toronto,ON
+ WANG LUOYI GoldenAppleJinchengNo.1Second Sichuan,China
+ WANG YUKCHORANDY VankeMeishaAcademy Shenzhen,China
+ WANG EVAN MarkvilleS.S. Markham,ON
+ WANG WEIFENG WuhanBritain-ChinaSchool Wuhan,China
+ WANG HONGYE SuzhouForeignLanguageSchool Suzhou,China
+ WANG ANJI EarlofMarchS.S. Kanata,ON
+ WANG AARON CanadaRoyalArtsHighSchool Vancouver,BC
+ WANG SICHENG OutstandingInternationalAcademy Markham,ON
+ WANG YIYI(BELLA) St.Mildred’s-LightbournSchool Oakville,ON
+ WEBSTER HARRISON RundleCollegeSr.H.S. Calgary,AB
+ WEN EDWIN BurOakS.S. Markham,ON
+ WIGGINS DRAKE MeadowridgeSchool MapleRidge,BC
+ WIJAYA LIONEL WardayaCollege WestJakartaDKIJakarta,Indonesia
+ WONG ISAAC GermanSwissInternationalSchool HongKong,HongKongSAR
+ WU WENXI GoldenAppleJinchengNo.1Second Sichuan,China
+ XU RUOYU EastviewS.S. Barrie,ON
+ XU OSCAR St.George’sSchool Vancouver,BC
+ YANG TERRELL(TIANYOU) WellingtonCollegeInternational Tianjin,China
+ YUAN PARKER AdcoteSchoolShanghai Shanghai,China
+ YUAN ZIYUE WuhanBritain-ChinaSchool Wuhan,China
+ YUMING LU VankeMeishaAcademy Shenzhen,China
+ 7
+StudentHonourRoll Palmar` esd´ etudiants
+ Name/Nom School/´ Ecole Location/Endroit
+ ZHANG XINGYUN WuhanBritain-ChinaSchool Wuhan,China
+ ZHANG EDWARD MacGregorSr.P.S. Waterloo,ON
+ ZHANG RAYMOND ColumbiaInt’lCollege Hamilton,ON
+ ZHENG JONATHAN IroquoisRidgeH.S. Oakville,ON
+ ZHONG YIMING FoshanNewFlightEducationServi FoshanCity,China
+ ZHOU LAWRENCE UpperCanadaCollegeUpperSchool Toronto,ON
+ ZHU TERRENCE EarlHaigS.S. NorthYork,ON
+ Group3:Scoresfrom64to67
+ ABIDI MUHAMMAD MapleH.S. Maple,ON
+ ABILKASSYM DANIAL QuantumSTEMSchool Nur-Sultan,Kazakhstan
+ ADOGA AGBO GracelandInt’lSchool PortHarcourt,Nigeria
+ AGARWAL SARTHAK ShivNadarSchoolGurgaon Gurgaon,India
+ ALI AHYAN MarcGarneauC.I. NorthYork,ON
+ ALPAUGH BETH ElmiraD.S.S. Elmira,ON
+ AOKUN WANG CountryGardenSliverBeachSchoo HuiZhou,China
+ ARAVIND DHISHA MerivaleH.S. Nepean,ON
+ BAHARIKHOOB POUYA CardinalCarterC.H.S. Aurora,ON
+ BEHESHTIAN RASTIN MichaelCrannyElem.School Maple,ON
+ BEKTURGANOV AMIRALY QuantumSTEMSchool Nur-Sultan,Kazakhstan
+ BHAT TISHYA MerivaleH.S. Nepean,ON
+ BOCHORIS ANGELOS AthensCollege Athens,Greece
+ CABRERA JAINO PhilippineScienceH.S.CentralV Argao,Philippines
+ CEREN YIGIT HisarSchool Istanbul,Turkey
+ CHEN ARI’I WesternTech.Comm.School Toronto,ON
+ CHEN JINDE FoshanNewFlightEducationServi FoshanCity,China
+ CHENG DANIEL BurOakS.S. Markham,ON
+ CHENG NICHOLAS SirWinstonChurchillS.S. Vancouver,BC
+ CONG ZHIROU ApplebyCollege Oakville,ON
+ CUI DANIEL UniversityofTorontoSchools Toronto,ON
+ DA-WARIBOKO DAIBEREKONBO GracelandInt’lSchool PortHarcourt,Nigeria
+ DATTA ROHAN MichaelCrannyElem.School Maple,ON
+ DENG TONY StephenLewisS.S. Thornhill,ON
+ DENISOVA ANNA AcademieSte.CecileInt’l Windsor,ON
+ DIBERT CHRISTOPHER ImmaculataH.S. Ottawa,ON
+ DONG TONY LaurelHeightsSecondarySchool Waterloo,ON
+ ELMOWAFY LOJAIN IhsanInternationalSchool Istanbul,Turkey
+ EMBATE DOMINICRHOWEL PhilippineScienceH.S.CentralV Argao,Philippines
+ FANG THOMAS XspaceUnicademyVancouver Richmond,BC
+ FENG DEO St.RobertC.H.S. Thornhill,ON
+ GADDI ROHAN PeoplesChristianAcademy Markham,ON
+ GAN JEREMY MichaelCrannyElem.School Maple,ON
+ GAUTAM SAMYAT ChinguacousyS.S. Brampton,ON
+ GHARORO MICHAEL MartingroveC.I. Etobicoke,ON
+ GO RICKY RiverviewH.S. Riverview,NB
+ GOSWAMI KARAN KitsilanoS.S.(English) Vancouver,BC
+ GUO MINGHAO GuangzhouForeignLanguageSchool Guangzhou,China
+ HAO KENNY ChristChurchGrammarSchool Claremont,Australia
+ 8
+StudentHonourRoll Palmar` esd´ etudiants
+ Name/Nom School/´ Ecole Location/Endroit
+ HOLT JAKOB O’NeillC.V.I. Oshawa,ON
+ HONG JIMIN NorthLondonCollegiateSchoolJe Seogwipo,KoreaRepublicof
+ HU JERRY WhiteRockChristianAcademy Surrey,BC
+ HUANG JINGKUN SuzhouForeignLanguageSchool Suzhou,China
+ HUANG MIKE MaxfieldAcademy Whitchurch-Stouffville,ON
+ IN SIEUN ConcordiaInternationalSchoolSh Pudong,China
+ IRIFETA AKPEVWEOGHENE GracelandInt’lSchool PortHarcourt,Nigeria
+ JANAKI ROHAN NorthLondonCollegiateSchoolSi Singapore,Singapore
+ JIN YIMING GloucesterH.S. Gloucester,ON
+ JIN AARON NewmarketH.S. Newmarket,ON
+ KARIM ZAYAN SouthFayetteHighSchool McDonald,PA
+ KARIYA MAMORU OkanaganMissionS.S. Kelowna,BC
+ KASSA MICHAL SukromnaspojenaskolaBritishIn Bratislava,Slovakia
+ KHABIYEV ALIKHAN QuantumSTEMSchool Nur-Sultan,Kazakhstan
+ KIM JUNYOUNG NorthLondonCollegiateSchoolJe Seogwipo,KoreaRepublicof
+ LAI LUKE JayaInt’lH.S. Mississauga,ON
+ LEE CURTIS InspirationPrivateSchool-Mark Markham,ON
+ LEE FRANCO HarrowInternationalSchoolHong HongKong,HongKongSAR
+ LI CHINGSHUN WahYanCollegeKowloon HongKong,HongKongSAR
+ LI ZIMO ColinKam Vancouver,BC
+ LIAO ZHANG-RAY DominicanInternationalSchoolTa TaipeiCity,Taiwan
+ LIN YIWEI YorkMillsC.I. NorthYork,ON
+ LIU YUANCHEN MeadowridgeSchool MapleRidge,BC
+ LIU BOKAI FoshanNewFlightEducationServi FoshanCity,China
+ LLOYD SHEEHAN BrotherAndreC.H.S. Markham,ON
+ LONG JULIAN St.Michael’sCollegeSchool York,ON
+ LU PETER UnionvilleH.S. Markham,ON
+ LU VICTORIA HavergalCollege NorthYork,ON
+ LY GABRIEL BishopAllenAcademy Etobicoke,ON
+ LYU BILL CambridgeInternationalAcademy Ajax,ON
+ MA ZHUOXUAN CollegeCharlemagneInc. Pierrefonds,QC
+ MASTE PIETER Kitchener-WaterlooC.I.andV.I. Kitchener,ON
+ MATTHEW RICARDOADRIEL BinaBangsaSchool Jakarta,Indonesia
+ MAXTED HUGO ChristChurchGrammarSchool Claremont,Australia
+ MIROK KRIVAN HylandElementary Surrey,BC
+ MOCANU GEORGE BayviewS.S. RichmondHill,ON
+ NANTHAKUMAR MITHULAN RichmondHillH.S. RichmondHill,ON
+ NGUYEN VIET MapleH.S. Maple,ON
+ PARK SIHU(KEVIN) NorthLondonCollegiateSchoolJe Seogwipo,KoreaRepublicof
+ PASSYNKOV STEVEN U.M.C.A.RichTreeAcademy VAUGHAN,ON
+ PEI MAX BayviewS.S. RichmondHill,ON
+ PONNIAH JANELLE BrotherAndreC.H.S. Markham,ON
+ PRASHANTH PRAJWAL A.R.MacNeillS.S. Richmond,BC
+ QIU WILLIAM CanadaRoyalArtsHighSchool Vancouver,BC
+ RAJAN SARAN Anglo-ChineseJuniorCollege Sinagpore,Singapore
+ RAVIN SWETHA MapleH.S. Maple,ON
+ REN ETHAN MillikenMillsH.S. Markham,ON
+ SEO HAYDEN NorthTorontoC.I. Toronto,ON
+ 9
+StudentHonourRoll Palmar` esd´ etudiants
+ Name/Nom School/´ Ecole Location/Endroit
+ SHAH DHAIRYA KingGeorgeVSchool HongKong,HongKongSAR
+ SHAH KRISHIV FatherMichaelMcGivneyC.H.S. Markham,ON
+ SHEN JIAXIN SuzhouForeignLanguageSchool Suzhou,China
+ SHEN BENJAMIN ColinKam Vancouver,BC
+ SHI RUIQI ThornhillS.S. Thornhill,ON
+ SHIN JIHUN NorthLondonCollegiateSchoolJe Seogwipo,KoreaRepublicof
+ SONG YANZHI NordAngliaSchoolGuangzhouPany Guangzhou,China
+ SONG JOHAN BurnabyNorthS.S. Burnaby,BC
+ SOOD AAYUSH BayViewHighSchool UpperTantallon,NS
+ SYED SAIFUDDIN TrinityCollegeSchool PortHope,ON
+ U HOUIAN PuiChingMiddleSchoolMacau Macau,MacauSAR
+ VANDERMEER COLIN RockwayMennoniteC.I. Kitchener,ON
+ VANNIASINKAM SIDNEY PickeringH.S. Ajax,ON
+ VASUDEVA LAKSHYA TurnerFentonS.S. Brampton,ON
+ VU ETHAN BloorC.I. Toronto,ON
+ WANG BRUCE PinetreeS.S. Coquitlam,BC
+ WANG KEVIN A.Y.JacksonS.S. NorthYork,ON
+ WANG DANIEL MapleHillSchool Richmond,BC
+ WANG JAMES WesternCanadaH.S. Calgary,AB
+ WANG ODIN UniversityofTorontoSchools Toronto,ON
+ WELCHMORGAN GEORGE BergenCountyAcademies Hackensack,NJ
+ WINGLING CHEUNG FoshanNewFlightEducationServi FoshanCity,China
+ WONG CHRISTAN UpperCanadaCollegeUpperSchool Toronto,ON
+ WU YIAN MarianopolisCollege Westmount,QC
+ WU JUSTINWENHAO St.TheresaofLisieuxC.H.S. RichmondHill,ON
+ WU BRIAN St.RobertC.H.S. Thornhill,ON
+ XIA KEVIN GlenforestS.S. Mississauga,ON
+ XU RAY MerivaleH.S. Nepean,ON
+ XU ARTHUR NewmarketH.S. Newmarket,ON
+ YANG YICHENG PortMoodySr.S.S. PortMoody,BC
+ YANG YINGJIE WilliamLyonMackenzieC.I. NorthYork,ON
+ YE GAVIN PierreElliottTrudeauH.S. Markham,ON
+ YE ALLAN MaxfieldAcademy Whitchurch-Stouffville,ON
+ YOON GAHUI PortMoodySr.S.S. PortMoody,BC
+ YU HAOTONG TheAffiliatedH.S.ofSouthChin GuangzhouGuangdong,China
+ YU DUNCAN St.RobertC.H.S. Thornhill,ON
+ YU MAX OakvilleTrafalgarH.S. Oakville,ON
+ YUAN BRYANTJIAYE PinnacleGlobalAcademy Auckland,NewZealand
+ ZHANG CHARLES TommyDouglasS.S. Vaughan,ON
+ ZHANG SOPHIE HavergalCollege NorthYork,ON
+ ZHENG ADAM MerivaleH.S. Nepean,ON
+ ZHOU NOAH FraserHeightsS.S. Surrey,BC
+ ZHOU QUEENIEYINFEI FoshanNewFlightEducationServi FoshanCity,China
+ Group4:Scoresfrom61to63
+ ALBRECHT ASH RockwayMennoniteC.I. Kitchener,ON
+ ALI MUDASIR BergenCountyAcademies Hackensack,NJ
+ ALONGE JADEN RockwayMennoniteC.I. Kitchener,ON
+ 10
+StudentHonourRoll Palmar` esd´ etudiants
+ Name/Nom School/´ Ecole Location/Endroit
+ ANDREI CHRIS InspirationLearningCentre Markham,ON
+ ANG KAIJUN Anglo-ChineseJuniorCollege Sinagpore,Singapore
+ ARMSTRONG JONATHAN St.Michael’sCollegeSchool York,ON
+ ARORA AKUL NepeanH.S. Ottawa,ON
+ ARUELO MIGUELENZO AssumptionR.C.S.S. Burlington,ON
+ BADRUZZAMAN NABIL R.H.KingAcademy Scarborough,ON
+ BAI JIWEI MapleHillSchool Richmond,BC
+ BAMBAR ANAND TheKaustSchool Thuwal,SaudiArabia
+ BASOVICH SHARON St.TheresaofLisieuxC.H.S. RichmondHill,ON
+ BEKURISHVILI IOANE St.JeandeBrebeufC.H.S Woodbridge,ON
+ BHATT SHIVAM TurnerFentonS.S. Brampton,ON
+ CAI CICI ChineseInt’lSchool HongKong,HongKongSAR
+ CALVERT KADEN IroquoisRidgeH.S. Oakville,ON
+ CHAKRABORTY RISHIK St.MarcellinusS.S. Mississauga,ON
+ CHANG JUIYU DominicanInternationalSchoolTa TaipeiCity,Taiwan
+ CHANG LEO PinetreeS.S. Coquitlam,BC
+ CHANG KEVIN MerivaleH.S. Nepean,ON
+ CHEN CHARLIE VankeMeishaAcademy Shenzhen,China
+ CHEN BRENDAN PickeringCollege Newmarket,ON
+ CHEN RAY Dr.G.W.WilliamsS.S Aurora,ON
+ CHEN DONGYU SuzhouForeignLanguageSchool Suzhou,China
+ CHEN JASON PierreElliottTrudeauH.S. Markham,ON
+ CHEN YUHONG CrescentSchool NorthYork,ON
+ CLAVEAU EVE VancouverTech.S.S. Vancouver,BC
+ CUI HAO PortMoodySr.S.S. PortMoody,BC
+ DAI RACHEL TheWoodlandsSec.School Mississauga,ON
+ DEITZ SAM LondonCentralS.S. London,ON
+ DHILLON VINAY RichmondHillH.S. RichmondHill,ON
+ DING YIZE WuhanBritain-ChinaSchool Wuhan,China
+ DONG XUZHOU SZ3ZCP Suzhou,China
+ DUBEY CHAITANYA CastlebrookeS.S. Brampton,ON
+ ELDOOD YOUSOF WesternCanadaH.S. Calgary,AB
+ ESSON QUINN DanforthCollandTech. Inst. Toronto,ON
+ FALVO-SCHRIDER JACOB RoyalWestAcademy Montreal-Ouest,QC
+ FENG BAOXUAN FoshanNewFlightEducationServi FoshanCity,China
+ FUNG ABBY BayviewS.S. RichmondHill,ON
+ GANJALI DANIEL UniversityofTorontoSchools Toronto,ON
+ GAO SOPHIA MarkhamDistrictH.S. Markham,ON
+ GASPART IVAN LyceeClaudel Ottawa,ON
+ GAYATHRIVIJAYARAGHAVAN SHANJIITHPRANOV Anglo-ChineseJuniorCollege Sinagpore,Singapore
+ GHANNAM ERIC NorthLondonCollegiateSchoolSi Singapore,Singapore
+ GNANESHAN THARUNIKA PickeringH.S. Ajax,ON
+ GOMEZ SEBASTIAN WoodbridgeCollege Woodbridge,ON
+ GU DEREK UpperCanadaCollegeUpperSchool Toronto,ON
+ GU ANDREW KTBYTE Lexington,MA
+ GUI JAMES HarrowInternationalSchoolHong HongKong,HongKongSAR
+ GUO OWEN GermanSwissInternationalSchool HongKong,HongKongSAR
+ GUO JASON FraserHeightsS.S. Surrey,BC
+ 11
+StudentHonourRoll Palmar` esd´ etudiants
+ Name/Nom School/´ Ecole Location/Endroit
+ GUO-LU ALLEN WesternCanadaH.S. Calgary,AB
+ GUPTA ANSH FleetwoodParkS.S. Surrey,BC
+ HE AARON WestmountCharterSchoolHS Calgary,AB
+ HE XINYANG BergenCountyAcademies Hackensack,NJ
+ HERMANN NOAH GuelphC.V.I. Guelph,ON
+ HOLDEN JACOB MartingroveC.I. Etobicoke,ON
+ HU YIHAN St.George’sSchool Vancouver,BC
+ HU XINYUE SuonAcademyQueenslea NorthYork,ON
+ HU ANTHONY PinnacleGlobalAcademy Auckland,NewZealand
+ HUA WEICHENG CanadaHefeiNo.1S.S.BCoffsh Hefei,China
+ HUANG GLENN MarcGarneauC.I. NorthYork,ON
+ HUANG KEVIN MaryWardC.S.S Scarborough,ON
+ HUANG SU MerivaleH.S. Nepean,ON
+ HUYNH RICHARD BluevaleC.I. Waterloo,ON
+ IWO ORABELEMA GracelandInt’lSchool PortHarcourt,Nigeria
+ JAIN PARTH BergenCountyAcademies Hackensack,NJ
+ JEFFRIES PATRICK NeilMcNeilH.S. Scarborough,ON
+ JI FULIN SentinelS.S. WestVancouver,BC
+ JIA JERRY FraserHeightsS.S. Surrey,BC
+ JIN EDWARD SemiahmooS.S. Surrey,BC
+ JIN JONATHAN RoyalWestAcademy Montreal-Ouest,QC
+ KACHHWAHA VIDHANSHU StonehillInternationalSchool Bangalore,India
+ KHAMBASWADKAR SHARVI St.MarcellinusS.S. Mississauga,ON
+ KONG HEATHER UniversityofTorontoSchools Toronto,ON
+ KUANG ANDREW NewmarketH.S. Newmarket,ON
+ KUKREJA KRISHIV TanglinTrustSchool Singapore,Singapore
+ LAO CHONHANG PuiChingMiddleSchoolMacau Macau,MacauSAR
+ LAU TED GermanSwissInternationalSchool HongKong,HongKongSAR
+ LAVRIC LUCIAN ResurrectionC.S.S. Kitchener,ON
+ LEE KAICHUNGJACKY WahYanCollegeKowloon HongKong,HongKongSAR
+ LEUNG ELINA LorettoAbbeyC.S.S. NorthYork,ON
+ LEUNG HONGSHING DiocesanBoysSchool Kowloon,HongKongSAR
+ LI ANITA UniversityTransitionProgram Vancouver,BC
+ LI WENTAO BITSchoolofComputerScience Beijing,China
+ LI ALEX SemiahmooS.S. Surrey,BC
+ LI YANRUI UniversityofTorontoSchools Toronto,ON
+ LI DONALD TheWoodlandsSec.School Mississauga,ON
+ LI ALVIN JohnMcCraeS.S. Nepean,ON
+ LI RYAN SirWinstonChurchillS.S. Vancouver,BC
+ LI JERRY FraserHeightsS.S. Surrey,BC
+ LI MAX NewmarketH.S. Newmarket,ON
+ LIANG JINXIAN TheCountryDaySchool KingCity,ON
+ LIM RYAN Anglo-ChineseJuniorCollege Sinagpore,Singapore
+ LIN YUYANG FrederictonChristianAcademy Fredericton,NB
+ LIN SUNNY StevestonLondonS.S. Richmond,BC
+ LIN JEREMY EarlHaigS.S. NorthYork,ON
+ LIU KAIFENG OutstandingInternationalAcademy Markham,ON
+ LIU FENGKAI OutstandingInternationalAcademy Markham,ON
+ 12
+StudentHonourRoll Palmar` esd´ etudiants
+ Name/Nom School/´ Ecole Location/Endroit
+ LIU BELLA ThornhillS.S. Thornhill,ON
+ LIU WILLIAM TrinityCollegeSchool PortHope,ON
+ LIU HAOJUN FoshanNewFlightEducationServi FoshanCity,China
+ LIU HAOHAN GoldenAppleJinchengNo.1Second Sichuan,China
+ LIU VICTOR CollegeCharlemagneInc. Pierrefonds,QC
+ LIU-BAI AUDREY MarianopolisCollege Westmount,QC
+ LOU YICHEN RickHansenS.S. Mississauga,ON
+ LUKAN ZACHARY EricHamberS.S. Vancouver,BC
+ LUNAGODINEZ AXEL PrepaTecenCuernavaca XochitepecMorelos,Mexico
+ LUO YUXIN NanjingForeignLanguageSchoolI Nanjing,China
+ MA QIANJIU CanadaHefeiNo.1S.S.BCoffsh Hefei,China
+ MA QIANYI BurOakS.S. Markham,ON
+ MA NICHOLAS RenertSchool Calgary,AB
+ MACGILLIVARY CAMERON CatholicCentralH.S. London,ON
+ MAHMOOD JUNAID YorkMillsC.I. NorthYork,ON
+ MALGAZ LARISSA RobertCollege IstanbulArnavutkoy,Turkey
+ MALJEVIC LUKA RichviewC.I. Etobicoke,ON
+ MAO HENRY PrinceofWalesS.S. Vancouver,BC
+ MARDIA ADEEV KCHighInternationalSchool Chennai,India
+ MARION TREY NepeanH.S. Ottawa,ON
+ MARSILI ADRIAN BishopMacdonellC.H.S. Guelph,ON
+ MIN BAILEY MarcGarneauC.I. NorthYork,ON
+ MO XUHAN NanjingForeignLanguageSchoolI Nanjing,China
+ MORLEY NATE MountDouglasS.S. Victoria,BC
+ MUDUMBI VAISHNAVI BergenCountyAcademies Hackensack,NJ
+ NAETOCHUKWU UGWU GracelandInt’lSchool PortHarcourt,Nigeria
+ OKWUDIRE TAYAMIKA AcademieSte.CecileInt’l Windsor,ON
+ OLIVA LUCAS LaurelHeightsSecondarySchool Waterloo,ON
+ OTUMALA OHECHILA GracelandInt’lSchool PortHarcourt,Nigeria
+ PAN ANTHONY MountDouglasS.S. Victoria,BC
+ PANCHAL MAURYA AndersonC.andV.I. Whitby,ON
+ PAPADAKIS NICOLAS AthensCollege Athens,Greece
+ PARK ALEXANDER St.AndrewsJ.H.S. NorthYork,ON
+ PARK HYORYN NorthLondonCollegiateSchoolJe Seogwipo,KoreaRepublicof
+ PARK OLIVER DaeguInternationalSchool Daegu,KoreaRepublicof
+ PEI BORRIS PinnacleGlobalAcademy Auckland,NewZealand
+ PING TRISTAN XspaceUnicademyVancouver Richmond,BC
+ QIU YANG OutstandingInternationalAcademy Markham,ON
+ QU ZIHAN St.Joseph’sCollegeSchool Toronto,ON
+ RIDDOLLS TIMOTHY MerivaleH.S. Nepean,ON
+ RONG CATHY OldSconaAcademicH.S. Edmonton,AB
+ RUSSELL BLAKE WestsideS.S. Orangeville,ON
+ RYU JAMIE LyceeFrancaisdeToronto Toronto,ON
+ SAKURAI RIN NorthLondonCollegiateSchoolSi Singapore,Singapore
+ SANKHYAN REYANSH(RAY) JakartaInt’lSchool Jakarta,Indonesia
+ SARKAR ANUSKA WilliamLyonMackenzieC.I. NorthYork,ON
+ SEETARAM TRISTAN NaparimaCollege SanFernandoW.I,TrinidadandTobago
+ SEMAGN BEREKET GlenforestS.S. Mississauga,ON
+ 13
+StudentHonourRoll Palmar` esd´ etudiants
+ Name/Nom School/´ Ecole Location/Endroit
+ SENTHILKUMAR SHIVA Anglo-ChineseJuniorCollege Sinagpore,Singapore
+ SEVASTIANOVA LADA RiverEastC.I. Winnipeg,MB
+ SHANBHAG RYAN EcoleMondialeWorldSchool Mumbai,India
+ SHEN SHERRY ChineseInt’lSchool HongKong,HongKongSAR
+ SILVA JASON NewmarketH.S. Newmarket,ON
+ SINGH SHAURYA R.H.KingAcademy Scarborough,ON
+ SRIPRASADH AMOL MerivaleH.S. Nepean,ON
+ STEELE NATHAN GovernorSimcoeS.S. StCatharines,ON
+ STOICHEV STEFAN AberdeenHallPreparatorySchool Kelowna,BC
+ STRAETEN NICHOLAS WaterlooOxfordD.S.S. Baden,ON
+ SU JASON ArchbishopMacDonaldH.S. Edmonton,AB
+ SYED IBRAHIM Dr.AnneAndersonHighSchool Edmonton,AB
+ TAM MANHEI WahYanCollegeKowloon HongKong,HongKongSAR
+ TAN XIAOHAN ChongqingYucaiSecondarySchool Chongqing,China
+ TANG JASMINE WesternCanadaH.S. Calgary,AB
+ TAO WILLIAM St.John’sKilmarnockSchool Breslau,ON
+ TENG YULI HolyTrinitySchool RichmondHill,ON
+ THAKKAR NAMITA SingaporeInt’lSchool Mumbai,India
+ TJIA MIGUEL JakartaInt’lSchool Jakarta,Indonesia
+ TJITRA JUSTIN JakartaInt’lSchool Jakarta,Indonesia
+ TSOTSOPOULOS EMILIOS GeorgiosIoakeimidis Athens,Greece
+ TUDOSIE LAURA LyceeFrancaisdeToronto Toronto,ON
+ TUTT ANDREW HighlandS.S. Comox,BC
+ UMAIPAGAN AJAY Dr.G.W.WilliamsS.S Aurora,ON
+ VASHISHTHA VIHAAN WhiteOaksS.S. Oakville,ON
+ VASUDEVAN HARSHAVARDAN Anglo-ChineseJuniorCollege Sinagpore,Singapore
+ VAZZOLER ADAM NotreDameC.H.S. CarletonPlace,ON
+ VIJAYINBASRI HASINI St.AugustineC.H.S. Markham,ON
+ WAHYUMORO AZIB WardayaCollege WestJakartaDKIJakarta,Indonesia
+ WAN JONATHAN VictoriaParkC.I. NorthYork,ON
+ WANG YUETONG BeijingNewTalentAcademy Beijing,China
+ WANG JACK ApplebyCollege Oakville,ON
+ WANG NATHAN WilliamLyonMackenzieC.I. NorthYork,ON
+ WANG HONGYI St.TheresaofLisieuxC.H.S. RichmondHill,ON
+ WANG LINGFENG TheWoodlandsSec.School Mississauga,ON
+ WANG KAIWEI TheWoodlandsSec.School Mississauga,ON
+ WANG DENNIS CanadaStarSecondarySchool Richmond,BC
+ WANG TSZFEI WilliamLyonMackenzieC.I. NorthYork,ON
+ WIDJAJA JOSEPH NorthAlleghenySeniorHighSchoo Wexford,PA
+ WIEBE RYDEN EricHamberS.S. Vancouver,BC
+ WONG RYAN SinarmasWorldAcademy BSDCity,Indonesia
+ WU RUI HefeiNo.8HighSchool Hefei,China
+ WU YULUN OutstandingInternationalAcademy Markham,ON
+ WU JUNHANG SuonAcademyQueenslea NorthYork,ON
+ WU GUANTING DaystarAcademyBeijing Beijing,China
+ XIE ALLEN FoshanNewFlightEducationServi FoshanCity,China
+ XIONG TIANRUI NanjingForeignLanguageSchoolI Nanjing,China
+ XU SHAWN AbbeyParkH.S. Oakville,ON
+ 14
+StudentHonourRoll Palmar` esd´ etudiants
+ Name/Nom School/´ Ecole Location/Endroit
+ YAMANAKA KYLE EricHamberS.S. Vancouver,BC
+ YAN VINCENT BurnabyNorthS.S. Burnaby,BC
+ YANG NATHAN St.RobertC.H.S. Thornhill,ON
+ YANG JIACHEN SuzhouForeignLanguageSchool Suzhou,China
+ YANG ZHIHAN WestfieldSecondarySchool Toronto,ON
+ YE ZIYU SuzhouForeignLanguageSchool Suzhou,China
+ YE BENNYBIN EltonAcademy RichmondHill,ON
+ YESSENGOS ALIMZHAN QuantumSTEMSchool Nur-Sultan,Kazakhstan
+ YU AN St.John’s-RavenscourtSchool Winnipeg,MB
+ YU RYAN PacificAcademy Surrey,BC
+ YUAN DUOMING SuonAcademyQueenslea NorthYork,ON
+ YUEN DARREN GermanSwissInternationalSchool HongKong,HongKongSAR
+ ZHANG FREDDIE PrinceofWalesS.S. Vancouver,BC
+ ZHANG HUAN OutstandingInternationalAcademy Markham,ON
+ ZHANG HAORAN MarianopolisCollege Westmount,QC
+ ZHANG STEVEN AccessAcademy Calgary,AB
+ ZHANG CHINGYIN SentinelS.S. WestVancouver,BC
+ ZHANG RENYU SuonAcademyQueenslea NorthYork,ON
+ ZHANG JUSTIN MichaelCrannyElem.School Maple,ON
+ ZHAO TERRY MapleHillSchool Richmond,BC
+ ZHAO YANJIE FoshanNewFlightEducationServi FoshanCity,China
+ ZHAO JIALE EarlHaigS.S. NorthYork,ON
+ ZHENG LUCAS CambridgeInternationalAcademy Ajax,ON
+ ZHENG ZHIYUN(OWEN) TerryFoxSecondary PortCoquitlam,BC
+ ZHOU RAYMOND BloorC.I. Toronto,ON
+ ZHOU CONNIE TheWoodlandsSec.School Mississauga,ON
+ 15
+StudentHonourRoll Palmar` esd’´ etudiants
+ SeniorCompetitors
+ Studentsarelistedinalphabeticalorderwithineachgroup.
+ Danschaquegroup,les´ el` evessontnomm´ esenordrealphabetiques.
+ Name/Nom School/´ Ecole Location/Endroit
+ Group1:Scoresfrom60to75
+ BAI RYAN InGeniusSTEAMEducation SanDiego,CA
+ BEI WARREN RockridgeS.S. WestVancouver,BC
+ BOYIN GONG TheH.S.AffiliatedtoRenminUni Beijing,China
+ CAI COLIN WilliamLyonMackenzieC.I. NorthYork,ON
+ CHAN PAKHEI DiocesanBoysSchool Kowloon,HongKongSAR
+ CHEN PAUL MerivaleH.S. Nepean,ON
+ CHEN HAORAN NanjingForeignLanguageSchoolI Nanjing,China
+ DAI DYLAN TheWoodlandsSec.School Mississauga,ON
+ HAO JACKIE ElginParkS.S. Surrey,BC
+ HE JUNMING InsightAcademyofCanada Scarborough,ON
+ HE MAXWELL ShanghaiH.S.Int’lDivision Shanghai,China
+ HE ZHENG AmbersonHighSchool Markham,ON
+ HO CHUNHO WahYanCollegeKowloon HongKong,HongKongSAR
+ HUANGJUNZONG EASON NanshaCollegePreparatoryAcadem Guangzhou,China
+ JIANG AUSTIN WestVancouverS.S. WestVancouver,BC
+ KATOV NATHAN ColonelByS.S. Gloucester,ON
+ KWAN YUNGHO DiocesanBoysSchool Kowloon,HongKongSAR
+ LI XIAOXI ShenzhenExperimentalSchool ShenzhenGuangdong,China
+ LI XIANG NanjingForeignLanguageSchoolI Nanjing,China
+ LIU HONGQIAN TheH.S.AffiliatedtoRenminUni Beijing,China
+ LIU MARCUS UniversityofTorontoSchools Toronto,ON
+ LIU JERRY DiocesanBoysSchool Kowloon,HongKongSAR
+ LIU YUHENG SouthridgeSchool Surrey,BC
+ MA JIM VictoriaParkC.I. NorthYork,ON
+ MIRESKANDARI SEYEDILIA TFShighSchool Northyork,ON
+ NAZARI ARYA WestVancouverS.S. WestVancouver,BC
+ PONS RAPHAEL GlebeCollegiateInstitute Ottawa,ON
+ RAN CUNZHOU JinanForeignLanguageSchool Jinan,China
+ ROZSA BALINT BloorC.I. Toronto,ON
+ SARCA VICTOR WilliamLyonMackenzieC.I. NorthYork,ON
+ SHAO SHUAIJIE OutstandingInternationalAcademy Markham,ON
+ SHEN SIMON A.Y.JacksonS.S. NorthYork,ON
+ SHI ZEXU NanjingForeignLanguageSchoolI Nanjing,China
+ SHIRAZI SHAYAN BraemarCollege Toronto,ON
+ SIU LOKYIN WahYanCollegeKowloon HongKong,HongKongSAR
+ WAN SUNNY BeijingMingchengAcademy Beijing,China
+ WANG HEDONG PinetreeS.S. Coquitlam,BC
+ WANG BOSCO DiocesanBoysSchool Kowloon,HongKongSAR
+ WANG IAN MarkvilleS.S. Markham,ON
+ WANG ZIRUI PrincetonInt’lSchoolofMathan Princeton,NJ
+ 16
+StudentHonourRoll Palmar` esd´ etudiants
+ Name/Nom School/´ Ecole Location/Endroit
+ XIA RUIZE NanjingForeignLanguageSchoolI Nanjing,China
+ XIAO MICHAEL Hillfield-StrathallanColl.H.S. Hamilton,ON
+ XU QIWEN NanjingForeignLanguageSchoolI Nanjing,China
+ XU SIHAN ShenzhenGritAcademy Shenzhen,China
+ YANG ROBERT WalterMurrayC.I. Saskatoon,SK
+ YE DANIEL WilliamLyonMackenzieC.I. NorthYork,ON
+ ZHANG CARL GlenforestS.S. Mississauga,ON
+ ZHANG RYANJON ChineseIntlSchool HongKong,HongKongSAR
+ ZHANG LEGOLAS VincentMasseyS.S. Windsor,ON
+ ZHAO ZIQI R.E.MountainS.S. Langley,BC
+ ZHOU CHANGHUI NingboXiaoshiH.S. NingboZhejiang,China
+ ZHU TIANCE TheAffiliatedH.S.ofSouthChin GuangzhouGuangdong,China
+ ZOU XIBEI NanjingForeignLanguageSchoolI Nanjing,China
+ Group2:Scoresfrom49to59
+ ALLAN NATHAN WardayaCollege WestJakartaDKIJakarta,Indonesia
+ BAI PENG Dr.CharlesBestS.S. Coquitlam,BC
+ BAI AIDAN InGeniusSTEAMEducation SanDiego,CA
+ CHEN QIANMU Richmond,BC
+ CHEN JERRY MarcGarneauC.I. NorthYork,ON
+ CHEN JEFFREY DavidThompsonS.S. Vancouver,BC
+ COTE JAMES EcoleJ.H.Picard Edmonton,AB
+ DAI JEREMY MarcGarneauC.I. NorthYork,ON
+ DENG RONGXUAN GoldenAppleJinchengNo.1Second Sichuan,China
+ DING YUFEI NanjingForeignLanguageSchoolI Nanjing,China
+ DONG XINYAN(PETER) BurnabyNorthS.S. Burnaby,BC
+ FENG CHENPENG OutstandingInternationalAcademy Markham,ON
+ FU YUXIN StouffvilleD.H.S. Stouffville,ON
+ GANI GUNADI WardayaCollege WestJakartaDKIJakarta,Indonesia
+ HA ANDREW BurnabyMountainS.S. Burnaby,BC
+ HAN AARON FraserHeightsS.S. Surrey,BC
+ HUANG SIQI ShenzhenExperimentalSchool ShenzhenGuangdong,China
+ HUANG QIUJIE Beijing101HighSchool Beijing,China
+ LEE KUN-YING KunshanH.S.ofJiangsuProvince Kunshan,China
+ LEI RYAN UniversityHillS.S. Vancouver,BC
+ LI SIJUN ProfessorChenEducationPalace Pomona,CA
+ LIU YIRAN NanjingForeignLanguageSchoolI Nanjing,China
+ LIU JOSEPH SirWinstonChurchillS.S. Vancouver,BC
+ LU WILLIAM Richmond,BC
+ MA WILLIAM StrathconaH.S. Edmonton,AB
+ MA ANDREW UniversityofTorontoSchools Toronto,ON
+ MOK TSZLUNG WahYanCollegeKowloon HongKong,HongKongSAR
+ MORLAND RUSSELL CameronHeightsC.I. Kitchener,ON
+ NAGARIYA ANISH MarcGarneauC.I. NorthYork,ON
+ SHABANZADEH MEHRAD YoungMathematicianAssociation Tehran,IranIslamicRepublicof
+ SHI KAIYI Richmond,BC
+ TAN ANDREW TheWoodlandsSec.School Mississauga,ON
+ TIAN ZHENGAN NanjingForeignLanguageSchoolI Nanjing,China
+ 17
+StudentHonourRoll Palmar` esd´ etudiants
+ Name/Nom School/´ Ecole Location/Endroit
+ WANG YIZHOU MarianopolisCollege Westmount,QC
+ WANG JOSHUA WilliamLyonMackenzieC.I. NorthYork,ON
+ WANG LUCAS BurnabyNorthS.S. Burnaby,BC
+ WANG XUEZHI RoyalSt.GeorgesCollege Toronto,ON
+ WANG JACK FoshanNewFlightEducationServi FoshanCity,China
+ WEN HUAIJIN FoshanNewFlightEducationServi FoshanCity,China
+ WONG ALEX BayviewS.S. RichmondHill,ON
+ XIAO ZECHENG NanjingForeignLanguageSchoolI Nanjing,China
+ XU SHEN GezhihighschoolofShanghaiChi Shanghai,China
+ XU WEIZHE NanjingForeignLanguageSchoolI Nanjing,China
+ YAGHOOBIVAYEGHAN RADMAN WestVancouverS.S. WestVancouver,BC
+ YANG PENGJIN LordByngS.S. Vancouver,BC
+ ZAKI TAREK Al-HodaInternationalSchool Giza,Egypt
+ ZHANG HUANRUI NanjingForeignLanguageSchoolI Nanjing,China
+ ZHENG YU ShenzhenExperimentalSchool ShenzhenGuangdong,China
+ ZHENG RICKEY UnionvilleH.S. Markham,ON
+ ZHOU SHUWEI MaclachlanCollege Oakville,ON
+ ZHU TONYCHEN St.RobertC.H.S. Thornhill,ON
+ ZHU JONATHAN ColonelByS.S. Gloucester,ON
+ Group3:Scoresfrom45to48
+ JAIN AYUSH TheShriRamSchoolAravali GurugramHaryana,India
+ BAO HENRY MarkvilleS.S. Markham,ON
+ CAO ELEX MarcGarneauC.I. NorthYork,ON
+ CERCHIA RADU St.JosephineVirtualHighSchool Kanata,ON
+ CHEN ZEYU PierreElliottTrudeauH.S. Markham,ON
+ DAI WILLIAM MarcGarneauC.I. NorthYork,ON
+ DING SIJIE GuanghuaCambridgeInternational Shanghai,China
+ DUONG ENRIC Dr.G.W.WilliamsS.S Aurora,ON
+ FAN CHUANYU NanjingForeignLanguageSchoolI Nanjing,China
+ GE YIJUN AbbeyParkH.S. Oakville,ON
+ GONG ZIHANG Richmond,BC
+ GUAN PEIZHE MarianopolisCollege Westmount,QC
+ GUO LOUIS UpperCanadaCollegeUpperSchool Toronto,ON
+ IRWAN FRANKLINFILBERT WardayaCollege WestJakartaDKIJakarta,Indonesia
+ JIA MENGTONG NanjingForeignLanguageSchoolI Nanjing,China
+ KUTAKH MATTHEW TrinityCollegeSchool PortHope,ON
+ LAM BRANDON St.TheresaofLisieuxC.H.S. RichmondHill,ON
+ LAU POKMAN WahYanCollegeKowloon HongKong,HongKongSAR
+ LEE JEREMY BergenCountyAcademies Hackensack,NJ
+ LI DARWIN UpperCanadaCollege(UpperSchoo Toronto,ON
+ LIANG JIARUI GoldenAppleJinchengNo.1Second Sichuan,China
+ LIN GLEN WilliamLyonMackenzieC.I. NorthYork,ON
+ LONG ZHOU WestmountCharterSchoolHS Calgary,AB
+ LUO YUZHONG PortMoodySr.S.S. PortMoody,BC
+ MANGUPLY DANIEL LondonCentralS.S. London,ON
+ METCALFE MARK TheWoodlandsSec.School Mississauga,ON
+ MIAO ZIYAN Richmond,BC
+ 18
+StudentHonourRoll Palmar` esd´ etudiants
+ Name/Nom School/´ Ecole Location/Endroit
+ OH JUSTIN MerivaleH.S. Nepean,ON
+ PLUGACHEV NIKOS St.TheresaofLisieuxC.H.S. RichmondHill,ON
+ QIAN CARLTON MarkvilleS.S. Markham,ON
+ REN JING UniversityofTorontoSchools Toronto,ON
+ RUFF CHARLIE NepeanH.S. Ottawa,ON
+ SHI FRANZJIAPENG SuzhouHighSchool Suzhou,China
+ SIDARTA OWEN SekolahPelitaHarapanSentulCit Sentul,Indonesia
+ SONG PEILIN KeystoneAcademy Beijing,China
+ SU JUNHAO FoshanNewFlightEducationServi FoshanCity,China
+ SUN JASONQIRAN IroquoisRidgeH.S. Oakville,ON
+ TAN RYAN NewmarketH.S. Newmarket,ON
+ WACHTEL ARI BergenCountyAcademies Hackensack,NJ
+ WANG JUE AmbersonHighSchool Markham,ON
+ WANG COLIN SirWinstonChurchillS.S. Vancouver,BC
+ WANG MANHE NanjingForeignLanguageSchoolI Nanjing,China
+ WEI HANSON WalnutGroveS.S. Langley,BC
+ WEI MICHAEL UniversityofTorontoSchools Toronto,ON
+ WONG JAYDEN WesternCanadaH.S. Calgary,AB
+ WU WILLIAM RichmondHillH.S. RichmondHill,ON
+ WU RUOYOU BasisInternationalSchoolGuangz Guangzhou,China
+ WU ANDY ChristChurchGrammarSchool Claremont,Australia
+ XU GENGLIANG NanjingForeignLanguageSchoolI Nanjing,China
+ XU YAN St.RobertC.H.S. Thornhill,ON
+ YANG ZHIBO NanjingForeignLanguageSchoolI Nanjing,China
+ YUAN TONY UniversityofTorontoSchools Toronto,ON
+ YUE DEVIN St.George’sSchool Vancouver,BC
+ ZENG GORDON MarkvilleS.S. Markham,ON
+ ZHANG YUEQIAN CollegeJeandeBrebeuf Montreal,QC
+ ZHANG BOYA TheAffiliatedH.S.ofSouthChin GuangzhouGuangdong,China
+ ZHAO YUQI NanjingForeignLanguageSchoolI Nanjing,China
+ ZHAO FUCHENG TheH.S.AffiliatedtoRenminUni Beijing,China
+ ZHENG CHARLES ElginParkS.S. Surrey,BC
+ ZHENG EDDY WhiteOaksS.S. Oakville,ON
+ ZHONG YANKANG TheAffiliatedH.S.ofSouthChin GuangzhouGuangdong,China
+ ZHOU CLEMENT SemiahmooS.S. Surrey,BC
+ ZHUANG IVY WilliamLyonMackenzieC.I. NorthYork,ON
+ Group4:Scoresfrom40to44
+ ARMSTRONG NICK BloorC.I. Toronto,ON
+ CAI DANIEL KTBYTE Lexington,MA
+ CHEN BAIYANG ClaremontS.S. Victoria,BC
+ CHEN YIXUAN OakvilleTrafalgarH.S. Oakville,ON
+ CHEN JINKAI OutstandingInternationalAcademy Markham,ON
+ CHEN PATRICK AccessAcademy Calgary,AB
+ CHEN KEVIN MillikenMillsH.S. Markham,ON
+ CHEN IRENE AndersonC.andV.I. Whitby,ON
+ CHU DARREN St.RobertC.H.S. Thornhill,ON
+ DONG YUXUAN ShenzhenExperimentalSchool ShenzhenGuangdong,China
+ 19
+StudentHonourRoll Palmar` esd´ etudiants
+ Name/Nom School/´ Ecole Location/Endroit
+ FONG ETHAN CrescentSchool NorthYork,ON
+ GAO ETHAN PortMoodySr.S.S. PortMoody,BC
+ HO SHUNNGAI DiocesanBoysSchool Kowloon,HongKongSAR
+ HUANG ALYN WilliamLyonMackenzieC.I. NorthYork,ON
+ JARABEK DANIEL BellHighSchool Nepean,ON
+ JIANG DAVID St.RobertC.H.S. Thornhill,ON
+ JINDAL CHINMAY HaroldM.BrathwaiteS.S. Brampton,ON
+ KONG BOXUAN(ALEX) OldSconaAcademicH.S. Edmonton,AB
+ LAU CHINGLAM WaterlooC.I. Waterloo,ON
+ LI CHRISTOPHER MarkvilleS.S. Markham,ON
+ LI NENG AbbeyParkH.S. Oakville,ON
+ LI ZICHEN Beijing101HighSchool Beijing,China
+ LIN ETHAN MarcGarneauC.I. NorthYork,ON
+ LIU JIANUO MeadowridgeSchool MapleRidge,BC
+ LU RUIXUAN AccessAcademy Calgary,AB
+ MA HAOBO NanjingForeignLanguageSchoolI Nanjing,China
+ NG AUSTIN DavidThompsonS.S. Vancouver,BC
+ PU DANIEL MarkvilleS.S. Markham,ON
+ QIAO YU J.N.BurnettS.S. Richmond,BC
+ QIU ANDREW ColonelByS.S. Gloucester,ON
+ RAGY MINA NanjingForeignLanguageSchoolI Nanjing,China
+ RAINA ROHAN A.Y.JacksonS.S. NorthYork,ON
+ REN ZHIJUN TheH.S.AffiliatedtoRenminUni Beijing,China
+ SHAN BAOLE CrescentSchool NorthYork,ON
+ SHAN DANIEL OakvilleTrafalgarH.S. Oakville,ON
+ SHAO JAMES RichmondGreenS.S. RichmondHill,ON
+ SHEN DENNIS MoscropS.S. Burnaby,BC
+ SHENG ZIAN St.George’sSchool Vancouver,BC
+ SINGH DRAVID HeartLakeS.S. Brampton,ON
+ SU DALTON TheWoodlandsSec.School Mississauga,ON
+ SUI ERIC MerivaleH.S. Nepean,ON
+ SUN KIRAN St.George’sSchool Vancouver,BC
+ SUN ANDREW WhiteOaksS.S. Oakville,ON
+ SZE JAYLEN A.Y.JacksonS.S. Kanata,ON
+ TAO HONGLI NanjingForeignLanguageSchoolI Nanjing,China
+ TAO WILLIAM RichmondHillH.S. RichmondHill,ON
+ TRAN DANNY MonsignorDoyleC.S.S. Cambridge,ON
+ VARTIC RIHARD ICHB Bucharest,Romania
+ WANG ZHENG IroquoisRidgeH.S. Oakville,ON
+ WANG JEFFJIFU TheH.S.AffiliatedtoRenminUni Beijing,China
+ WANG AIDAN WilliamLyonMackenzieC.I. NorthYork,ON
+ WEI XIANBIN NanjingForeignLanguageSchoolI Nanjing,China
+ XU KEVIN LillianOsborneH.S. Edmonton,AB
+ XUE JOYI AndersonC.andV.I. Whitby,ON
+ YANG DEREK St.TheresaofLisieuxC.H.S. RichmondHill,ON
+ YE AARON MarkvilleS.S. Markham,ON
+ YOU GAVIN IroquoisRidgeH.S. Oakville,ON
+ YU BARBERRY MapleH.S. Maple,ON
+ 20
+Student Honour Roll
+ Palmar` es d´ etudiants
+ Name/Nom
+ ZHANG
+ ZHANG
+ ZHANG
+ ZHANG
+ ZHANG
+ ZHAO
+ ZHENG
+ ZHENG
+ ZHENG
+ ZHOU
+ ZHOU
+ School/´ Ecole
+ KAI TONG
+ KENNY
+ HENRY
+ RYAN
+ DANIEL
+ FUMIN
+ MATTHEW
+ BAORUI
+ DOROTHY
+ JERRY
+ JOSHUA
+ Royal Grammar School Guildford Na
+ St. Theresa of Lisieux C.H.S.
+ William Lyon Mackenzie C.I.
+ Bayview S.S.
+ St. Robert C.H.S.
+ Beijing 101 High School
+ Markville S.S.
+ Shenzhen Experimental School
+ Vincent Massey S.S.
+ London Int’l Academy
+ Evan Hardy C.I.
+ Location/Endroit
+ NANJING, China
+ Richmond Hill, ON
+ North York, ON
+ Richmond Hill, ON
+ Thornhill, ON
+ Beijing, China
+ Markham, ON
+ Shenzhen Guangdong, China
+ Windsor, ON
+ London, ON
+ Saskatoon, SK
